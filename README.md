@@ -2,32 +2,31 @@
 
 ### DevOps & Platform Engineer
 
-Azure · Kubernetes · GitOps · Bicep IaC · Release & Platform Engineering
+Azure · Kubernetes · GitOps · Infrastructure as Code · CI/CD
 
 📍 Athens, Greece<br>
-🏢 Supporting **10+ AKS clusters** and **30+ microservices** on a cloud migration platform for a major Greek bank.
+🏢 Accenture · Cloud migration and platform engineering in the banking sector
 
 ---
 
 ## About me
 
-I joined the banking cloud migration project as a **Cloud DevOps Engineer** and grew into a **DevOps & Platform Engineer** role. I build the Azure infrastructure that hosts our services, own the pipelines that deliver them, and help keep the platform running through releases, cluster upgrades, and disaster recovery exercises.
+I was hired as a Cloud DevOps Engineer and turned to a Platform DevOps Engineer. 
 
-My day-to-day work spans **Azure infrastructure as code**, **GitOps delivery**, and **platform operations**. I also maintain the local environment developers use to test services and troubleshoot issues before deploying to AKS.
+I build and maintain Azure platforms and the tools developers use to ship software. I enjoy turning the steps people repeat by hand into code they can review, reuse, and run with confidence.
+
+Most days I work with **Azure Kubernetes Service (AKS)**, **Bicep**, **Argo CD**. **Azure DevOps and CI/CD** and keep **Platform Resilience and maintenance**.I care about the developer experience, too: being able to run a service locally, understand why a pipeline failed, and know what to do next take the next step and into improving the Platform as better as possible.
 
 ---
 
 ## What I work on
 
-- **Infrastructure as Code (IaC):** I design and deploy Azure infrastructure for Kubernetes, databases, messaging, and monitoring using **Bicep** and **Azure Verified Modules (AVM)**.
-- **GitOps & Kubernetes:** I manage **30+ microservices across 10+ environments** using **Argo CD** and declarative GitOps manifests. I configured **Horizontal Pod Autoscaling (HPA)** so workloads scale with demand without Argo CD resetting the replica count during sync.
-- **Release & Platform Engineering:** I own the **Azure DevOps CI/CD pipelines** and have reduced build and deployment times. Automating release, bugfix, and hotfix workflows cut manual effort by **over 35%**.
-- **Self-Hosted Build Agents:** I provisioned **Linux and Windows** agents on **Azure Virtual Machine Scale Sets (VMSS)** using **Bicep** for infrastructure and **Azure Image Builder** for the agent images.
-- **AKS & Calico Upgrades:** I put Calico changes under version control and built staged node pool migrations into **Azure DevOps** pipelines. The process covers upgrading the control plane, cordoning and draining nodes, and validating workloads before retiring the old pools.
-- **Disaster Recovery:** I provided overnight on-call support during the annual disaster recovery exercise, when the **staging environment served live platform traffic for 24 hours**.
-- **Local Developer Parity:** I maintain a **Podman** environment that mirrors our cloud setup so developers can get started faster and debug services locally.
-- **Platform Operations & Documentation:** I monitor platform health, security, and costs, troubleshoot build and release failures, and maintain Azure resources. I document pipeline, release, and cluster procedures for the engineering teams that use them.
-- **AI & Workflow Automation:** I use primarily **Claude** to troubleshoot Azure resources, Azure DevOps logs through **(MCP)** servers. I use **Claude Skills** in my daily work to automate recurring tasks and troubleshoot failures faster. I also use it also for troubleshooting clusters.
+— I use **Bicep** and **Azure Verified Modules** to build repeatable Azure environments for applications, databases, messaging, and monitoring.
+— I manage 10+ AKS clusters and use **Argo CD** and **Helm** to keep deployments consistent across environments.
+— I build and maintain **Azure DevOps** pipelines, automate release workflows, and manage the self-hosted agents that run them.
+— I plan cluster upgrades, troubleshoot production issues, and support disaster recovery exercises. I also keep an eye on platform health and cloud costs.
+— I maintain **Podman** environments so developers can run and debug services locally against a setup that reflects the cloud platform.
+— I use **Claude**, **MCP servers**, and **Claude Skills** to investigate pipeline failures and automate recurring engineering tasks and troubleshoot K8s Clusters.
 
 ---
 
@@ -64,7 +63,8 @@ My day-to-day work spans **Azure infrastructure as code**, **GitOps delivery**, 
 ![Elastic](https://img.shields.io/badge/ELK-005571?style=flat-square&logo=elastic&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=flat-square&logo=dynatrace&logoColor=white)
 
 ---
 
-- **Languages:** Greek (native), English (C2)
+**Languages** · Greek (native) · English (C2)
