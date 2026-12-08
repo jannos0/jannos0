@@ -5,7 +5,8 @@
 Azure · Kubernetes · GitOps · Infrastructure as Code · CI/CD
 
 📍 Athens, Greece<br>
-🏢 Accenture · Cloud migration and platform engineering in the banking sector
+🏢 Cloud Platform Maintenance, Azure DevOps (CI/CD), GitOps Manifests and K8s Cluster Management. as a DevOps & Platform Engineer serving the LIVE Platform of the biggest bank in Greece.
+(10+ AKS Clusters and 30+ Microservices across 12+ enviroments)
 
 ---
 
