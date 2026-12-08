@@ -5,7 +5,7 @@
 Azure · Kubernetes · GitOps · Bicep IaC · Release & Platform Engineering
 
 📍 Athens, Greece<br>
-🏢 Accenture · Supporting **10+ AKS clusters** and **30+ microservices** on a cloud migration platform for a major Greek bank.
+🏢 Supporting **10+ AKS clusters** and **30+ microservices** on a cloud migration platform for a major Greek bank.
 
 ---
 
