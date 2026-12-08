@@ -1,31 +1,33 @@
 # Hi, I'm Ioannes 👋
 
-### Cloud & DevOps Engineer
-· Azure · Kubernetes · GitOps · Bicep IaC · Release & Platform Engineering
+### DevOps & Platform Engineer
+
+Azure · Kubernetes · GitOps · Bicep IaC · Release & Platform Engineering
 
 📍 Athens, Greece<br>
-🏢 Maintaining the Cloud enterprise platform for one of the biggest Greek banks. Driving Cloud Migration, DevOps automation, and Platform Reliability.
+🏢 Accenture · Supporting **10+ AKS clusters** and **30+ microservices** on a cloud migration platform for a major Greek bank.
 
 ---
 
 ## About me
 
-I build reliable, repeatable cloud infrastructure and delivery workflows for enterprise systems. My focus centers on Infrastructure as Code (IaC), GitOps-based Kubernetes delivery, end-to-end CI/CD optimization, environment parity, and operational support that keeps releases moving safely.
+I joined the banking cloud migration project as a **Cloud DevOps Engineer** and grew into a **DevOps & Platform Engineer** role. I build the Azure infrastructure that hosts our services, own the pipelines that deliver them, and help keep the platform running through releases, cluster upgrades, and disaster recovery exercises.
 
-Currently, I specialize in designing, deploying, and maintaining production **Azure & AKS** environments using **Bicep (AVM)** and **Argo CD**, while streamlining local and cloud developer workflows.
+My day-to-day work spans **Azure infrastructure as code**, **GitOps delivery**, and **platform operations**. I also maintain the local environment developers use to test services and troubleshoot issues before deploying to AKS.
 
 ---
 
 ## What I work on
 
-- **Infrastructure as Code (IaC):** Designing, deploying, and managing scalable Azure environments (AKS, databases, messaging, monitoring) using **Bicep IaC (Azure Verified Modules)** for modular, pipeline-driven deployments.
-- **GitOps & Kubernetes:** Managing containerized microservices and enterprise AKS deployments using declarative GitOps practices with **Argo CD** and **Helm**.
-- **Release & Platform Engineering:** End-to-end ownership and continuous optimization of Azure DevOps pipelines, reducing build/deployment times and enforcing release controls.
-- **Cluster Upgrades & Maintenance:** Planning and running AKS version upgrades via Azure Automation across environments, complete with comprehensive upgrade and rollback plans.
-- **Self-Hosted Infrastructure:** Configuring and maintaining self-hosted Azure DevOps VMSS agents (Linux/Windows) via Bicep and **Azure Image Builder** tailored to project requirements.
-- **Local Developer Parity:** Maintaining and enhancing a containerized local development environment using **Podman** to mirror cloud infrastructure 1:1, accelerating onboarding and debugging.
-- **AI & Workflow Automation:** Leveraging Claude AI with **Model Context Protocol (MCP)** and Agentic Skills to automate intelligent workflows, facilitate Agent-to-Agent (A2A) communication, and optimize token usage.
-- **Operations & Documentation:** Maintaining operational health, security, cost optimization, and pipeline monitoring while authoring internal technical wikis to support cross-functional Agile sprints.
+- **Infrastructure as Code (IaC):** I design and deploy Azure infrastructure for Kubernetes, databases, messaging, and monitoring using **Bicep** and **Azure Verified Modules (AVM)**.
+- **GitOps & Kubernetes:** I manage **30+ microservices across 10+ environments** using **Argo CD** and declarative GitOps manifests. I configured **Horizontal Pod Autoscaling (HPA)** so workloads scale with demand without Argo CD resetting the replica count during sync.
+- **Release & Platform Engineering:** I own the **Azure DevOps CI/CD pipelines** and have reduced build and deployment times. Automating release, bugfix, and hotfix workflows cut manual effort by **over 35%**.
+- **Self-Hosted Build Agents:** I provisioned **Linux and Windows** agents on **Azure Virtual Machine Scale Sets (VMSS)** using **Bicep** for infrastructure and **Azure Image Builder** for the agent images.
+- **AKS & Calico Upgrades:** I put Calico changes under version control and built staged node pool migrations into **Azure DevOps** pipelines. The process covers upgrading the control plane, cordoning and draining nodes, and validating workloads before retiring the old pools.
+- **Disaster Recovery:** I provided overnight on-call support during the annual disaster recovery exercise, when the **staging environment served live platform traffic for 24 hours**.
+- **Local Developer Parity:** I maintain a **Podman** environment that mirrors our cloud setup so developers can get started faster and debug services locally.
+- **Platform Operations & Documentation:** I monitor platform health, security, and costs, troubleshoot build and release failures, and maintain Azure resources. I document pipeline, release, and cluster procedures for the engineering teams that use them.
+- **AI & Workflow Automation:** I use primarily **Claude** to troubleshoot Azure resources, Azure DevOps logs through **(MCP)** servers. I use **Claude Skills** in my daily work to automate recurring tasks and troubleshoot failures faster. I also use it also for troubleshooting clusters.
 
 ---
 
